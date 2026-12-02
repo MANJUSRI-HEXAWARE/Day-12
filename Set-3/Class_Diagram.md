@@ -1,4 +1,4 @@
-# Hospital Billing System – Class Diagram and Notes
+
 
 ## Class diagram
 
