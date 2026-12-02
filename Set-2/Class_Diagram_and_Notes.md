@@ -83,12 +83,5 @@ The rental, billing and reporting responsibilities are separated into `RentalSer
 | Bike | Rs. 500 | Rs. 150 |
 | Van | Rs. 2,500 | Rs. 800 |
 
-The question does not specify exact rates, so these are sample values used for demonstration. Rental total = daily rate × rental days + late fee × late days.
+These are sample values used for demonstration. Rental total = daily rate × rental days + late fee × late days.
 
-## Run
-
-Use Python 3.10 or later:
-
-```bash
-python Vehicle_Rental_System.py
-```
